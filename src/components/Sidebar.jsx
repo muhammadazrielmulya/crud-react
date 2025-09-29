@@ -1,5 +1,5 @@
 import { Link, useLocation } from "react-router-dom";
- import { FaHome } from "react-icons/fa";
+ import { FaHome, FaRegUser } from "react-icons/fa";
 
 export default function Sidebar() {
      const location = useLocation();
@@ -28,14 +28,14 @@ export default function Sidebar() {
 
         <li>
           <Link
-            to="/produk"
-            className={`flex items-center gap-3 p-4 mx-2 rounded-lg ${location.pathname === "/produk"
+            to="/user"
+            className={`flex items-center gap-3 p-4 mx-2 rounded-lg ${location.pathname === "/user"
                 ? "bg-red-400 text-white font-semibold"
                 : "text-gray-700 hover:bg-gray-100"
             }`}
           >
-            <FaHome />
-            <span>Produk</span>
+            <FaRegUser />
+            <span>User</span>
           </Link>
         </li>
 
